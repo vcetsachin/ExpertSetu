@@ -12,7 +12,7 @@ export default function Home({ approved, find, card }) {
       <header className="hero">
         <div>
           <span className="eyebrow">
-            ✳ {t("LOCAL REPAIR MARKETPLACE \u00b7 NAGPUR DEMO")}
+            ✳ {t("LOCAL REPAIR MARKETPLACE \u00b7 NAGPUR")}
           </span>
           <h1>{w[6]}</h1>
           <p>{w[7]}</p>

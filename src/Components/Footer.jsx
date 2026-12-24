@@ -9,7 +9,7 @@ export default function Footer({}) {
   const tr = t;
   return (
     <footer>
-      <b>✳ FixMitra</b>
+      <b>✳ ExpertSetu</b>
       <span>
         {w[19]} · {t("Browser-only prototype")}
       </span>

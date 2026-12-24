@@ -18,7 +18,7 @@ export default function Navbar({ route, lang, L, dark, D }) {
   return (
     <nav>
       <a className="logo" href="#/">
-        ✳ Fix<span>Mitra</span>
+        ✳ Expert<span>Setu</span>
       </a>
       <div className="navlinks">
         {["", "find", "doctor"].map((p, i) => (
